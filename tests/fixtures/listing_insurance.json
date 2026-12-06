@@ -1,0 +1,40 @@
+[
+ {
+  "audited": "Un-Audited",
+  "broadCastDate": "14-Feb-2025 17:15:00",
+  "companyName": "INSA Insurance Limited",
+  "consolidated": "Consolidated",
+  "cumulative": "Non-cumulative",
+  "difference": "00:00:21",
+  "exchdisstime": "14-Feb-2025 17:15:00",
+  "insuranceType": "Life-Insurance",
+  "ixbrl": "https://nsearchives.nseindia.com/corporate/ixbrl/LI_50002_60002_iXBRL_WEB.html",
+  "naAttach": null,
+  "period": "Quarterly",
+  "periodEnd": "31-Dec-2024",
+  "relatingTo": "Third Quarter",
+  "symbol": "INSA",
+  "xbrl": "https://nsearchives.nseindia.com/corporate/xbrl/LI_50002_60002_14022025051500.xml",
+  "isin": "INE000B01019",
+  "seqNumber": "9100002"
+ },
+ {
+  "audited": "Un-Audited",
+  "broadCastDate": "14-Feb-2025 17:05:00",
+  "companyName": "INSA Insurance Limited",
+  "consolidated": "Non-Consolidated",
+  "cumulative": "Non-cumulative",
+  "difference": "00:01:06",
+  "exchdisstime": "14-Feb-2025 17:05:00",
+  "insuranceType": "Life-Insurance",
+  "ixbrl": "https://nsearchives.nseindia.com/corporate/ixbrl/LI_50001_60001_iXBRL_WEB.html",
+  "naAttach": null,
+  "period": "Quarterly",
+  "periodEnd": "31-Dec-2024",
+  "relatingTo": "Third Quarter",
+  "symbol": "INSA",
+  "xbrl": "https://nsearchives.nseindia.com/corporate/xbrl/LI_50001_60001_14022025051500.xml",
+  "isin": "INE000B01019",
+  "seqNumber": "9100001"
+ }
+]
